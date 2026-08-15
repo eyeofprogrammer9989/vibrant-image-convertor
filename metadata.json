@@ -1,0 +1,5 @@
+{
+  "name": "Vibrant Image Converter",
+  "description": "A high-performance image converter and file size compressor with target size optimization, quality scaling, and multi-format support.",
+  "requestFramePermissions": []
+}
